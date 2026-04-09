@@ -10,7 +10,7 @@ from ollama import ChatResponse, Client
 
 from .assistant import Assistant
 
-MODEL = "gemma3:27b"
+MODEL = "bjoernb/gemma4-e4b-fast"
 
 class OllamaAssistant(Assistant):
     """Ollama Assistant for handling chat interactions."""
